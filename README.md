@@ -1,16 +1,27 @@
-## Hi there 👋
+Hi, I’m Abdulkadir Dhaffe 👋
 
-<!--
-**AbdulkadirDhaffe/AbdulkadirDhaffe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst | Business Intelligence | Business Analytics
 
-Here are some ideas to get you started:
+I’m a Banking & Finance graduate transitioning into Data Analytics and Business Intelligence, with a focus on turning raw data into clear insights and better business decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Skills & Tools
+
+Excel • SQL • Power BI • Python • Tableau 
+
+📊 What I Work On
+
+* Data Cleaning & Preparation
+* Exploratory Data Analysis
+* Business Intelligence & Dashboards
+* Data Visualization
+* Business Insights & Reporting
+
+🚀 Currently Exploring
+
+Artificial Intelligence & Machine Learning
+
+I use this GitHub to document my analytics projects, practical work, and continuous learning.
+
+🤝 Connect
+
+LinkedIn: linkedin.com/in/abdulkadir-abdullahi-mohamed
