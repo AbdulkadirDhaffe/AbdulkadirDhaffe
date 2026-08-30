@@ -1,6 +1,6 @@
 Hi, I’m Abdulkadir Dhaffe 👋
 
-Data Analyst | Business Intelligence | Business Analytics
+Data Analyst | Business Intelligence Analyst
 
 I’m a Banking & Finance graduate transitioning into Data Analytics and Business Intelligence, with a focus on turning raw data into clear insights and better business decisions.
 
