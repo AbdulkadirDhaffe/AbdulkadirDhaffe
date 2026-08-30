@@ -50,6 +50,7 @@ Built an executive-style Power BI dashboard to analyze clinic profitability acro
 
 **Microsoft Excel | Power Query | PivotTables | Charts | Business Insights**
 
+---
 
 ## 🤖 AI & Machine Learning Journey
 
