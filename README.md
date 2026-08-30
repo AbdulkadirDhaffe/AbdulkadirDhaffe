@@ -2,7 +2,9 @@
 
 ### Data & Business Analyst | Business Intelligence | AI & ML Enthusiast
 
-I'm a Data Analyst with a background in Banking & Finance, helping businesses turn raw and complex data into clear, meaningful insights. I work through the data process by cleaning, analyzing, and visualizing data to identify trends, performance gaps, and business opportunities. I then translate those findings into practical insights and recommendations that help businesses understand their challenges, make informed decisions, and improve their performance.
+I'm a Data Analyst with a background in Banking & Finance, helping businesses turn raw and complex data into clear, meaningful insights. 
+I work through the data process by cleaning, analyzing, and visualizing data to identify trends, performance gaps, and business opportunities. 
+I then translate those findings into practical insights and recommendations that help businesses understand their challenges, make informed decisions, and improve their performance.
 
 My current focus is building practical experience across **Data Analytics, Business Intelligence, and AI/ML**, with a growing interest in predictive analytics and machine learning.
 
