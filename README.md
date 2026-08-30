@@ -95,7 +95,7 @@ I'm currently continuing my professional development through structured learning
 
 I'm always interested in connecting with analysts, business professionals, mentors, recruiters, and people working in **Data Analytics, Business Intelligence, Finance, AI, and Machine Learning**.
 
-**LinkedIn:** [Abdulkadir Abdullahi Mohamed](www.linkedin.com/in/abdulkadir-abdullahi-mohamed)
+**LinkedIn:** [Abdulkadir Abdullahi Mohamed](www.linkedin.com/in/abdulkadir-abdullahi-mohamed-6910bb22a)
 
 **GitHub:** [AbdulkadirDhaffe](https://github.com/AbdulkadirDhaffe/AbdulkadirDhaffe)
 
