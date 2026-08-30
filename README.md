@@ -52,8 +52,11 @@ Built an executive-style Power BI dashboard to analyze clinic profitability acro
 ### 🛒 Abyan Grocery Sales Analysis
 
 **Python | Pandas | NumPy | Matplotlib | Seaborn | Jupyter Notebook**
+
 Completed an end-to-end Python data analysis project following:
+
 **Raw Data → Inspection → Data Tracking → Cleaning → EDA → Visualization → Insights → Recommendations**
+
 Analyzed branch performance, product categories, products, monthly sales, payment methods, customer types, gender, and cashier performance.
 
 ---
