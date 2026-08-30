@@ -35,42 +35,21 @@ My current focus is building practical experience across **Data Analytics, Busin
 
 ---
 
-## 📂 Featured Projects
+## 📂 Sample Featured Projects
 
 ### 🏥 SmileCare Dental Clinic — Clinic Profitability Analysis
 **Power BI | DAX | Data Modeling | Business Intelligence**
 Built an executive-style Power BI dashboard to analyze clinic profitability across multiple locations.
 
-**Focus areas:**
-
-* Revenue & profit performance                    * Profit margin analysis
-* Patient mix and appointment performance         * Waiting time and no-show analysis
-* Cost analysis   * Location-level performance    * Business findings and recommendations
-
----
-
 ### 🛒 Abyan Grocery Sales Analysis
 
 **Python | Pandas | NumPy | Matplotlib | Seaborn | Jupyter Notebook**
 
-Completed an end-to-end Python data analysis project following:
-
-**Raw Data → Inspection → Data Tracking → Cleaning → EDA → Visualization → Insights → Recommendations**
-
-Analyzed branch performance, product categories, products, monthly sales, payment methods, customer types, gender, and cashier performance.
-
----
 
 ### ☕ Coffee Shop — Sales Analytics Project
 
 **Microsoft Excel | Power Query | PivotTables | Charts | Business Insights**
-Developed a practical Excel analytics project focused on transforming transactional sales data into business insights.
-**Focus areas:**
-* Data cleaning and preparation     * Sales performance by branch
-* * Product and category analysis   * Monthly sales trends
-* Payment behavior   * PivotTable analysis   * Business recommendations
 
----
 
 ## 🤖 AI & Machine Learning Journey
 
